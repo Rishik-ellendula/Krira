@@ -1,0 +1,58 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment files (often contain API keys)
+.env
+.env.*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-* 
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Builds
+dist/
+build/
+*.egg-info/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Local models / data / logs
+models/
+data/
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.onnx
+*.log
+
+# Large media and audio recordings
+*.wav
+*.mp3
+*.m4a
+
+# Secrets and credentials
+secrets.json
+*/secrets/*
